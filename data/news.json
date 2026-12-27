@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:30:23+09:00",
+  "updatedAt": "2026-12-28T06:07:11+09:00",
   "newsSource": "Google 뉴스 RSS (기사 제목·발행시각·링크)",
   "status": {
     "수원": "정상",
@@ -11,11 +11,434 @@
   "articles": [
     {
       "city": "용인",
+      "title": "[제보] 경기 용인시 원룸텔에서 불…23명 대피",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSWWl4V3BrZGdvaEpLT0kxNUJlOFVwWXFNNTgwRlB1R0I4TjFzQ3N6MGVtYTVOV2l2alJUbHE1Sm1GeW9IenY5OUI2c2JENFJNRTAwRy0yVVpyRGhGbENtdm1jQ0NwRkk?oc=5",
+      "publisher": "연합뉴스TV",
+      "publishedAt": "2026-12-28T05:33:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "정명근 화성시장의 연말...지역경제 살피고 시민 복지 챙기고",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIX1VBdW8tQkFXalJVRDNhZDNvZ0V6cE1BSUZhN1NBdGxhUWc2V0pMOURsdnJ2X3dmMHIxZWQ0UUhCR3RBYVJ1bXJ1TXFuckxIUFdpcVdYYVp6UQ?oc=5",
+      "publisher": "아주경제",
+      "publishedAt": "2026-12-28T05:05:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인시의회, AI 연구모임 한 해 결산…'의정 혁신' 방향과 과제",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wWFRTUi1UM1d5ZmxmUmFFTm1SV3VfeEhvUWpORWlqeDBZWGQ1RXZUWHhEd3FoSkFtalhXMVBQcEp6WGpCZjlfMVoyT0pRQQ?oc=5",
+      "publisher": "전자신문",
+      "publishedAt": "2026-12-28T01:24:33+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "수원",
+      "title": "재난문자",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VamFsRlQ5cnBRTDJNMjU3Nks2Rk1sTlRUMmpfcmdjWGgxN2ZVR19xZnoxUnRST1hidmVNY0w0S01oTTllTjdpbzdOYS1WWnFxa0RBU3RacHlXekN1RjRUdlQ1dHJ3U2hFcWJn?oc=5",
+      "publisher": "KBS 재난포털",
+      "publishedAt": "2026-12-28T01:12:16+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인시산업진흥원 소공인특화지원센터 지원기업 대표 2명, 중소벤처기업부 장관상 수상",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lUWZPYWppZkwxdE5ncU9ienVydWlERnZBSERkangwZ1FGUXdOeXNfU1QzVzVxeXpEQWtYck9rZzlOcTltZXhwRnMwdzVyTlFsVWhBdEhjN1ZqYXJ4c0hsTGUwNA?oc=5",
+      "publisher": "시사미래신문",
+      "publishedAt": "2026-12-28T00:59:57+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인시 가구공장서 불…소방 대응 1단계 발령",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZVVg4ZWoyVW96NzVLdExYNmJacXF1MVhCQUFyWnloZXdoRDZ6Z0FzZHh1MnpRd1JlS2hqZWxrTDI5ZGJtcnNLSXBILWpRLWRxR19IaERTSlJRNkJYSUs2bzlLRTdaVE1KTGtjb0dR?oc=5",
+      "publisher": "KBS 뉴스",
+      "publishedAt": "2026-12-28T00:57:26+09:00",
+      "incident": false,
+      "relatedArticles": [
+        {
+          "city": "용인",
+          "title": "용인 처인구 가구공장서 불…대응 1단계 발령",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDUnlSSWpHX2xKbDU5S1V4LVo0Uk96QzUyaGZSaExrU2lCQXhqbXpYSmdObUo4RmdBQkpnZXVTN29TQ1NKbm9JYzIwUG93WnN3a2ktTXdn?oc=5",
+          "publisher": "뉴스1",
+          "publishedAt": "2026-12-27T22:24:55+09:00",
+          "incident": false
+        }
+      ],
+      "relatedCount": 1,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "화성시, 일자리로 여는 '희망내일' 취업 취약계층 155명 모집",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9raXR3TnYzVmcwaDdoaDY3VkVHRERlSWRYd2hFSXY1V292TW5nUldwRnRBaVBLem1obGwwLVNPU3R4RXh4bkV5WmwyUWY2dw?oc=5",
+      "publisher": "전자신문",
+      "publishedAt": "2026-12-28T00:46:58+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인 반도체에 양자·AI 더한다…용인산업진흥원, '융합기술' 육성에 첫발",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RX002V0xxZ1RjSEtaRDNFU1pRSXlpeWhFckRocVV2cG1kcGZPWUhwSlpvUUktbW1vRFN5dWMybk9VWWNZeFNlN0lEaVhWQQ?oc=5",
+      "publisher": "전자신문",
+      "publishedAt": "2026-12-28T00:03:56+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인 포곡읍 2층 가구공장서 화재…대응 1단계 발령·진화 중",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxZjRKaE9FNEo4dHF6eWc0Q0NuRlZTT0wyQmF5OGEybzNmQnNyX3hFNk5MY0VYNlFTQ2xWVGNNdkpmbWdRMmdkRlB6Q3loWk1JdUE?oc=5",
+      "publisher": "AI경기방송",
+      "publishedAt": "2026-12-27T23:22:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "수원",
+      "title": "이재준 수원시장, “수원 돔구장 경기남부 랜드마크 될 것”",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PWmZIbmJQTEU3RHUtUTdoVGtuRi04M2tYdkxaMndOMmV6MWNFYUhYclVnUk1BR0R2dGxFUnNKODhVMkNLczFVaW56dDNBZjlwelE2ZEJEd3dYLXpTeTd0clF6Q2xmNTBpbmpmZnB0b3RXVmM?oc=5",
+      "publisher": "동방일보",
+      "publishedAt": "2026-12-27T23:03:46+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "수원",
+      "title": "수원시의회, ‘수원 방문의 해 성과보고회’ 참석",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14SnJJcXlvb1RyYzgzNWxrY3g5a3pfSmZvd0JGMWRaNnczM2huNGRMalZUTFFNZzJXYmcxT1Jxa3NRVGYxVGwtaXlmS1BzbHNjTWlMQ21LQ3IwNW1YTURXQnZjTGZaU1ZtQkVXS1cwWnN0WEE?oc=5",
+      "publisher": "동방일보",
+      "publishedAt": "2026-12-27T23:02:50+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "오산",
+      "title": "오산시의회, 삼성전자 하수처리수 재이용 관련 간담회 개최",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTGJUcWVrNHYzMkI2NnZ0Vk1rSnRQcUUyRjlnQWFmWWdEYVIzM0l5Uk5oRTdCcE5RMU5SYTNDalRxbkJJOWc5NTBWXzc2eXJ2ZlRrem1XcEFmZ3ZZV2o5dGRCRGxVX21ONFhySmlVU1RmWm8?oc=5",
+      "publisher": "동방일보",
+      "publishedAt": "2026-12-27T23:01:56+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "화성특례시, 동탄2신도시 신규 나들목 설치 추진",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EcFhockwxZW1RWlV0czEtWUlUQXRlWUl2Qk9kNmJmdGNXUGdzTi1VZzFuVjNIY0V1YklQaDZXTHFmdlFpRGM3LU9xSl9OOVhZOFJzNkhEVE0tOF8zN3EwbXBzdVU0VkpjbDJZdEFCOHdfRzA?oc=5",
+      "publisher": "동방일보",
+      "publishedAt": "2026-12-27T23:01:10+09:00",
+      "incident": false,
+      "relatedArticles": [
+        {
+          "city": "화성",
+          "title": "화성특례시, 동탄2신도시 신규 나들목 설치 본격 추진",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VV1VDUmxTSF9YTkJFUllxeFJvenJjWHhJY0xJZ2ZkbVdRSy1jRnduclhfQkUzS25rRmpTajJ3XzFoLWpLcWlnN21IWDd5b3BUWkxXU0dPY1N3ZUI2NUpuWnJiOW1UTTc3cXU2UFdQazgzZw?oc=5",
+          "publisher": "웹이코노미",
+          "publishedAt": "2026-12-27T13:42:15+09:00",
+          "incident": false
+        }
+      ],
+      "relatedCount": 1,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "화성시의회, “의원 6명 5분자유발언, 추가경정예산안 등 심의·의결”",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZzduUjFUSEFieFNZV1N4TmpYRFMtRGVCemNZSmUwTUpHNGd0VjNNalBCekc0ZE5fQ3dXWjhzcExRNzRjY2s2TUY5b0paODdXaUtQSWRwLVJyWS0yeV9KVkk1cEJTalIwT0lNbkNWamxyQ0k?oc=5",
+      "publisher": "동방일보",
+      "publishedAt": "2026-12-27T22:57:54+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인시 포곡읍 백령로 178 우드워커스 공장화재 안전안내",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NU3p4VVkwYm1sazMzRTdXaFpMY2EzZEwyaTdsQVhfb2xmWGVoTDBkWHZHSDRhVXVOX1R5V0pYMERWTXlFNXY3bUxOZGR5NnRtb2oxZVE2em5WMFJfWTNrNUlLZFNMallzQkc0Mw?oc=5",
+      "publisher": "한국사회복지저널",
+      "publishedAt": "2026-12-27T22:52:54+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인 처인구 가구공장 화재…소방당국 대응 1단계 진화",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nQ2FzV1UyM0h2eEV3aHJNWjA1Q0VHc0hEUmI0bHNrOFRESzR6UEdVTEFMLTk3NXJkNmhzQzFkWnRGMHFQaHRzYUViWQ?oc=5",
+      "publisher": "재경일보",
+      "publishedAt": "2026-12-27T22:41:04+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인 가구 공장서 큰불…대응 1단계 발령",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYjBlWDVDZ2gzVDFIZ0VRS2I4WlUyX0tUTjloeW1vSVpkbWJMVnRPR1BHYTdkeTRXQWJmWDZwWGh1WWgwN3RXdmlLMXZEeHo1b19UZS11OEdiSmJuZHZ3Y3p4QmVtNWREd2JqaEw0OUtQTUgtS1ZJMDVoY0w1bVJVREdXV2d3NnVIWDljbHFESQ?oc=5",
+      "publisher": "mnews.sbs.co.kr",
+      "publishedAt": "2026-12-27T22:38:17+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인 처인구 2층 가구공장서 불…대응 1단계 발령해 진화 중",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81Z1JkRmRjODZLSHR2b1U4ZEI0VHVxSWJDd1ozLUVva3ZVTExCSnN4eTJVVlg1V0VaeFd2THA0QmpUeWd3REhaOTZfNG8wcXRBY2ltSnBwZ2k4Zw?oc=5",
+      "publisher": "파이낸셜뉴스",
+      "publishedAt": "2026-12-27T22:36:35+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "한국어촌어항공단, 화성시 '해·내수면 수산자원 조성사업' 완료",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KOXJNZmlhYkx6akdZbG9qVXNwVHFaU3J4MFduLUpVUzRJR0J6VTZNeVFRNjhpVnlmVnd2NktXbVlQZ0N4c2dWNi1RUkVWME96Ym1NUkRiRkY1UFE2Wlc4T0FfekZFbm1Bcmc?oc=5",
+      "publisher": "컨슈머타임스",
+      "publishedAt": "2026-12-27T22:36:26+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "‘아크메르 동탄’ 공공기여금 납부… 화성시 단일 사업지 역대 최대",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUMXBzWGNaazNYR0F0aWlianVfN3VRZHpSR09US2ItSU9XbWt3Z0lRMzBISGZZMjY4ejdiaXZKem51Y21vOEdqMGlySjZBNmhMM2NabVZUWmM0c3FGYjktTU4xMHZISUZPOHI5SW5n?oc=5",
+      "publisher": "더리포트",
+      "publishedAt": "2026-12-27T22:31:23+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인 가구 공장서 화재…대응 1단계",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIeFpuUUZfOGpkVTdNeWk3N1JaeEQyUHVyaUNpQmlvNEVqNjRiSWVLWmc0Z1F2LVc3eXRCYjJGakZZcW1MM1hTalZNOXVWLU9tRWV3VDh3d25QLXBaZ1g0c0RwNXE3UUxydzc1dTMtbjR1Y3hzc2VsN9IBeEFVX3lxTFBIeFpuUUZfOGpkVTdNeWk3N1JaeEQyUHVyaUNpQmlvNEVqNjRiSWVLWmc0Z1F2LVc3eXRCYjJGakZZcW1MM1hTalZNOXVWLU9tRWV3VDh3d25QLXBaZ1g0c0RwNXE3UUxydzc1dTMtbjR1Y3hzc2VsNw?oc=5",
+      "publisher": "뉴시스",
+      "publishedAt": "2026-12-27T22:28:24+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "화성시, 눈길 미끄러진 SUV에 가압장 파손…‘100여 가구 단수’",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Lci1xTnVzSW4wZ2lMenNjNGVtcVdnelM5d2RzNG4tNGR2eENQMkh1ZHcxajdqbFozcV9kelF2QmVzQUw0NHkzZXZtRjIzMGxQX3hsYUZzMjE5RHFYZGUtaEp3?oc=5",
+      "publisher": "CWN",
+      "publishedAt": "2026-12-27T22:20:15+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "경기 용인 수지구 원룸텔에서 불‥다친 사람 없어",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84aTBDRHFGTmhmbEg1VW1PckVHblBpRXMxdXdpX0oyQUtUODJIVVRhb1FEMjlYVWJLeE5NeU1NaU9NZm9FbFNqMVllTDNFU0dta2tlaHFjZEFPcUJtR2tLWS1WSXVXNGxuRlp6N253LWVGZVhEX0tQZNIBeEFVX3lxTE0tMEI5ZDJ6eDNsN3hybEhtSGI5Zm9MWWRMbGNiNi1YbUIzOHgzS3U5bU5QZU9va3dVQnAwRUZSdk1ncm8zRlNna3dDWm45b192Njk2QUp0SWRYOHBJSDl4N2h1YUxxZWFXQ2F6aXdQOW0xejAxRTlYTg?oc=5",
+      "publisher": "MBC 뉴스",
+      "publishedAt": "2026-12-27T21:46:14+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "경기 화성동탄경찰서, 연말연시 음주운전 특별단속 4건 적발",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xcWlOZEMzZEpGeXVNbGU3Vmk5ckYtdWltbmhlVVJtVWdPSDJ1YWs1N3UxeXZ0bTN0aFAxNEZIbFRUMEpSYWtIMHNIYl9PX2Fwc3lrVGJVMHAyWjItbVA4V0t0a1ROVXdQU1dlSHR3?oc=5",
+      "publisher": "뉴스타운",
+      "publishedAt": "2026-12-27T21:09:29+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "수원",
+      "title": "수원시, 군 공항 이전 해법 찾기 위해 수원·화성 시민 한자리에..",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBteGtOTWp5M19jbnR6V2tKdFlzajAyam5uQ0U3bktQdmZDdjVieG90d3dNVFhnMUQyREF6SUFONXJpTWcybkFNRWV3b3E5SFNESnJYYTNfdkZGN2VHcEtuWQ?oc=5",
+      "publisher": "비전21뉴스",
+      "publishedAt": "2026-12-27T21:06:38+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "오산",
+      "title": "오산시, 2027년 상반기 공공일자리 123명 모집",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhcVBCZUVqcW5SeWg0SGZQQTRKN0lQcU1UTlU2SVZRTXM1cVZmMXNMUk1pZjNpYnNXOWNrei15ZndyR3V3LXY1LWhwSE55N2ZBNHNhcW93TjFLR3l2UmtzTGhJV3FuTDhsaWZobjFB?oc=5",
+      "publisher": "뉴스타운",
+      "publishedAt": "2026-12-27T20:31:25+09:00",
+      "incident": false,
+      "relatedArticles": [
+        {
+          "city": "오산",
+          "title": "오산, 2027년 상반기 공공일자리 123명 모집",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02SEtXM0ZlY09xVEZSZVhQcXdFRnQ3bXY0RnRYb3VVR1hJT0N3bDlvUmNKMndnQlhqaWJXdEFDcmNIR2tRalpGdEVUTzFaa0xoWHlwNFdkSXJjTDN5RE1rdXY5U2VFUjFvN09r?oc=5",
+          "publisher": "서울일보",
+          "publishedAt": "2026-12-27T11:49:24+09:00",
+          "incident": false
+        }
+      ],
+      "relatedCount": 1,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "(이슈)용인시의회, 정말 창피하네…청렴도 3년 연속 `5등급`",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9FeWYwbk16X2RTSVpsRHhJRWw3UGdxcVhCR0ZZUmI5TENNbVRvUGp5QjBzWHRnMVBIeVE4VWt5TjlnQXBv?oc=5",
+      "publisher": "일간경인",
+      "publishedAt": "2026-12-27T20:15:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "수원",
+      "title": "경기도, 수원역 인근에 24시간 이동노동자 쉼터 마련",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OV3Z2WEVmdUViTi1CUWh4eW1yNnBORERWSkFJU1pqaXFzNlhCNHBNSlFKNE9oRzNRdFhoU3BuT1lCMjhYNDF2d2ttTmIwekRuRmwxaXpvSzhCYXZLQ1M2Z0ZR?oc=5",
+      "publisher": "뉴스폼",
+      "publishedAt": "2026-12-27T19:36:07+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "[시리즈 265·특집] 용인시, 원삼~마평 국지도 57호선 2,219억 원 사업 확정…반도체 공장은 가동 앞두고 도로 착공은 언제?",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VeHB4YWlmNGFNOVp2RXp4b0ViOHR5UlNlYWkzb3dWWGlRSjIwLXRNbkNyeDRxQWVXaUo4NThQLWUzbTQzU0xkaHhnWlRZY0RkbzlTajZTaTVOd2hrcXZMTW9ZdzZtc1HSAWtBVV95cUxNZndLX3o4c05iQm13UmRsd2RSQjRfT3l2V3hSYnZfYXNhc3U1U2U3WlZLRG5NelJzazV0N0Z0bXlyVWR6Qm1pb2NoQTI5amd3NlB5bklBeHoyZFJPdGs3NXRad3M1dHJTZWVqZw?oc=5",
+      "publisher": "경기남부저널",
+      "publishedAt": "2026-12-27T19:26:02+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인시의회 김길수 의원, 주민지원기금 마을별 독립 운용 근거 마련",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhWUVuSG5rdWlSYU81NDBEdmxKTW04WmNXVHFmN3hVOWtvVWt5cjBMXzVKYW1tT3A1TVo1akdCY1NMekZQaWtOYzFnZ0Q1NmlqWGhudGpfZXI1TVBrQVpnbDNVa1ZTWTUtbmJNNHdkakNLdEdCOEpiV0Q0cnk?oc=5",
+      "publisher": "글로벌에픽",
+      "publishedAt": "2026-12-27T19:12:41+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인시의회 안치용 의원, 공중화장실 안전관리 강화… 개정 조례안 가결",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsVU1sZFo5UUppcG51bm5icDltNERaWTY0MFhNSkJPLTk5dTNuY2hFaVNHZFh3VXNwZlFVR3UyRXNxbUgxbm4wNnVSVGlOT21JZV9jZ09ZejczYmk1bVlmbEstXzBtYUpTeklNM3I2N3JIcGYybkhSX29uNA?oc=5",
+      "publisher": "글로벌에픽",
+      "publishedAt": "2026-12-27T19:11:07+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "화성시, 내년 희망내일사업 참여자 155명 모집",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tYld3dnNxOUtxNGFucW96dXZmLXFQbW1iNUFMdlBFQXVKcE1kWW41TTlPY2ZHSFV5RDNObU5oaGtGYjV2X0J5Yl9oWWp0YWtERUV2WXNQNkxpanVRWk5wcUJPTlltcHpqWGc?oc=5",
+      "publisher": "서울파이낸스",
+      "publishedAt": "2026-12-27T18:55:04+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "경기 용인시 아파트에서 불‥1명 심정지",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PNmVXS2E2WGI0dlpER3FDMVdhQ0JpLWhZNlJmQW0zZDJaeHdlTnpYNzZyVlBvcEk1eEhTUFpqVDN5Z1oyR0FiLWFYa0dtVTY3OVFZYmxQeDVtcmNEQ0R5WG41ZVAwLWM5b1NkNnZ2R0laMVJxak5tS9IBeEFVX3lxTE1GUzdTNWdfNnpOS3pXUEduQkw0TDE0QlhzXzVubVhETU9ha2xTQk4xenkwaVlOSi0zbnFZeElLT1BETWdUZ2hJb195LVJQTnZOd01fLWlXaWVMcUczMDF6N1VVdUFyNkdCZmcycTUwc1U4emtISHh0cw?oc=5",
+      "publisher": "MBC 뉴스",
+      "publishedAt": "2026-12-27T18:50:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "박병민 용인시의원, 행복마을관리소 설치·운영 근거 마련",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zVlFfdXlYbUtyQnpwX1JENmE4WXhrQVZHaXZHVzFoUUFCZDRUbnR2aDAzZUx1dHdEZmJSMW05NFBxd19rem1qRDBzR1BYUEdxcEdpTDlUOTVqUmR0cXpCb0xXUTlYaWZ6b1hDWFFfcDbSAXRBVV95cUxOVzdvaVkzMnE0NUxRMG1ueURmMEVhLVN5dVpWeS1PUFc4QURxNjdOVW95Z29RLWJ0M091T2dreTQ0STFodG5rWWxibDZrLTIxVzVNWEEtREpESFQ4Z05SdlphNW12UFVvUWdYN1V3alhxbm5xTA?oc=5",
+      "publisher": "이뉴스투데이",
+      "publishedAt": "2026-12-27T18:50:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인시·울산과기원, 반도체 AI 최고위과정 마무리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mRk5GalBYUTdDdnpVSUVKMmlzNVZWRjhPNWpQejJLUnFhaHlrekRtU1JnZjEwYi1LbFpkaXVYc21FU3Y4RjNIak10bTRZd1psOHdCWk14RXhmQS15QVItRjhtOV9oTWNGQ1BJaHNR?oc=5",
+      "publisher": "현대일보",
+      "publishedAt": "2026-12-27T18:38:40+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "오산",
+      "title": "오산시, 대설 대비 비상근무 돌입…제설작업 총력 대응",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pZzFJaUk2MEhjYTU1V1lLeEFaTy1sV3lIaU4yTGxSSmpsMVJrdXZoUFkxQVZHWmtqWnVQV0QyMWhTTFVsdjhmX28xV2NlZk53N29sQkk5QnJHMnA2eVhRONIBeEFVX3lxTE81c2kwUW9QMlJKdHFhbklXclJWT2RCVlptS2ZCMVRHaU9BbHIxX1lwbVlrXzNKVjZPbjRSMUY4NzVjWlZBU2tSNnY0WkszQ1VlRktZZ2NlcU9FcHBwLUNVa1puNDFLeWVyY0cwbnkzRjZiUFN5dF9XNA?oc=5",
+      "publisher": "뉴시스",
+      "publishedAt": "2026-12-27T18:36:21+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
       "title": "용인 죽전동 16층 아파트 9층서 화재…80대 심정지 구조·소방관 부상",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NUGFCZFA5anBvWWVBbW1sX3pmYjJGSlh2TnBvNXoydEJENGh3aHVDM0p6el9XQlFUU2RPX3lNWHc5SWpTN3FrUFpUQVZYSWxBcWc?oc=5",
       "publisher": "AI경기방송",
       "publishedAt": "2026-12-27T18:22:00+09:00",
-      "incident": false,
+      "incident": true,
       "relatedArticles": [],
       "relatedCount": 0,
       "relevance": "지역기사"
@@ -41,9 +464,20 @@
       "relevance": "지역기사"
     },
     {
+      "city": "화성",
+      "title": "화성시 화산동에 나타난 ‘우리동네 산타’... 아이들에게 전한 잊지 못할 크리스마스이브",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKdlBLTEVlbkI2MUY3a3pfRmNHakpnVEg4T2pGWHN3WmZiTGQwU3dmZzlLZGprbHNsdkNVcE5YeG9wZkd5ZzAwdF95TElKNmk0OEg4R0E3MHdaSDktNjB1X1lhZUM?oc=5",
+      "publisher": "중앙뉴스타임스",
+      "publishedAt": "2026-12-27T17:20:13+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
       "city": "수원",
       "title": "수원시체육회, 수원 돔 구장 유치 기원 홍보 활동나서",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uWExRZG1tN0c2YnM5emUtVXJ0aEl0c05STUJwQkVVYzFMT29VamtXOE9XTUFsRjk5dXB5M0dxbHVqNmktZ211TmhaX3FWT1E4N1lDcVg5ZnNGZjQyTkdaTVVrQzZfNVoxSXR4bWV3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92UDVZTHJKOVVac3VEUDFmZEs1dUxWZU5MWjJPckh0TlIyX0RuZnpqNmUzZmZibXluYlhGX3pMSUJvWmp3T19rbzYzcnM4djNxVExqWEc1bzJnM3hYSHNFdjc1TjJob0dPRjFTNjFYVQ?oc=5",
       "publisher": "중부일보",
       "publishedAt": "2026-12-27T17:18:00+09:00",
       "incident": false,
@@ -84,7 +518,7 @@
         {
           "city": "용인",
           "title": "용인시 기흥구, 지방세 전자고지 수신 정보 정비",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOWE5JWnhtV19YR2h4azlSWU9TbmdxQzNRUHVkWVpWazU0YW9rZURueFNHLWVTY0xQLVZzcndGdzVlZnRzWXhrZXROWW9YclQwUXB2TDNyYXBMald1eGlMYw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOWE5JWnhtV19YR2h4azlSWU9TbmdxQzNRUHVkWVpWazU0YW9rZURueFNHLWVTY0xQLVZzcndGdzVlZnRzWXhrZXROWW9YclQwUXB2TDNyYXBMald1eGlMY9IBeEFVX3lxTE5HU2FISktydkh2TGMyeVhqcnh2eTVhVjFTYmd3dENXeEhGMDlGcHFtUTF1REdoYXNta0YyN1J5TG5QY2NHa0hBYy1wM3lXREgyX0llQ0hKRk9HMm8wWTdCV0hHZnU3UUFBdTdYZUQ4ZjBEajNFb0dwQg?oc=5",
           "publisher": "뉴시스",
           "publishedAt": "2026-12-27T15:24:17+09:00",
           "incident": false
@@ -131,21 +565,45 @@
     {
       "city": "화성",
       "title": "꾸준한 나눔으로 전하는 이웃사랑... ㈜지알테크, 화성시 동탄구에 1,000만 원 기탁",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DQVF1dDNvaEJUanZaamh3THZlcjRwbGpkRjk3em9zZVRXYXFmWExvWml5UC1nX2NSd3JWU1R6YjFUSnFzdTRueS1FYlV2VnpVQlZnTGNrbllFU2c1U2ZNTw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sSUMxMGE2Ty1ya0o3RmJCcjF3YndOdGo2cVBiRTB6Mk1DM3gzb3oxNWtPWXJ4VExkQjZHcHFhVnpBZmYtNFlScG80OUU2SDZDWUpOc3JBYTFqY0E?oc=5",
       "publisher": "경기경제신문",
       "publishedAt": "2026-12-27T16:55:32+09:00",
       "incident": false,
-      "relatedArticles": [
-        {
-          "city": "화성",
-          "title": "꾸준한 나눔으로 전하는 이웃사랑... ㈜지알테크, 화성 동탄구에 1,000만 원 기탁 > 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02M2czYV9sZGxaSXVnMFRMY0VEM0ZaazFvbEswb2duaUtZcXNMVHQzcXYzZlRtNlU3TVczeFBiaDd1M0ZrUTZ2S2RrWQ?oc=5",
-          "publisher": "더코리아",
-          "publishedAt": "2026-12-26T12:20:29+09:00",
-          "incident": false
-        }
-      ],
-      "relatedCount": 1,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "“수고했-선”… 지는 해가 건네는 한 해의 인사 화성시 만세구, ‘2026 궁평 해넘이 행사’ 개최",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JMDBZdGJRdUhhU3pSY3o0cUh2Tjk2c1hNenowR1ZTdHdidXdaZTdsTC1UMWlSdlFwNFRKWHNXWklkUlFmYmxFSWdfU2xEaEdITUJ1b0dKbFFjVUFFeTltaQ?oc=5",
+      "publisher": "경기경제신문",
+      "publishedAt": "2026-12-27T16:53:52+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "화성",
+      "title": "“생활 안정·자립 돕는다”… 화성특례시, 2027년 1단계 희망내일사업 모집",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zUmM1LWtvN0lISTRfbEFKb19IdmJxWXppMXh1TngzNW9FdW1ycHZ4TXV3MUVCRjE1WWNralBkQVZKRVB4bTllbV83NEFkTWxfdHhPRmJVaVdIZWhpeUFHRHQ0QnpQTE0wN1E?oc=5",
+      "publisher": "경기시사투데이",
+      "publishedAt": "2026-12-27T16:38:45+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "오산",
+      "title": "“생활 안정·자립 돕는다”… 화성특례시, 2027년 1단계 희망내일사업 모집",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zUmM1LWtvN0lISTRfbEFKb19IdmJxWXppMXh1TngzNW9FdW1ycHZ4TXV3MUVCRjE1WWNralBkQVZKRVB4bTllbV83NEFkTWxfdHhPRmJVaVdIZWhpeUFHRHQ0QnpQTE0wN1E?oc=5",
+      "publisher": "경기시사투데이",
+      "publishedAt": "2026-12-27T16:38:45+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
       "relevance": "지역기사"
     },
     {
@@ -169,11 +627,11 @@
       "relevance": "지역기사"
     },
     {
-      "city": "화성",
-      "title": "“수고했-선”… 지는 해가 건네는 한 해의 인사 화성시 만세구, ‘2026 궁평 해넘이 행사’ 개최",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WZEpHOHRXVExndGV1TDljV2xXZXhnYS1vaTdCeUZrMHZJNG5heFRiV1I2QkpWbkVpMmVoLVY5TlRHTnZkZlNaY2Ric01Sb3o1dWpFQklzbDFPamdjZUpfcHpndnpwQjdHUzdUdFhibw?oc=5",
-      "publisher": "뉴스파노라마",
-      "publishedAt": "2026-12-27T16:29:54+09:00",
+      "city": "용인",
+      "title": "\"노인 사고 잦아\" 용인경전철 김량장역 에스컬레이터, 더 느려졌다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBka1NIWWZWRXZXZ3RlMXBhWWlzTWN4c1dCSHdYWTZGTk9JdkVhWU1NMUVyZmYzdlpQUVVrQVdPNHJhcFhreElnLWF0VWdpdnd3SEloVkFnakI0T0dvZ0F2VU5YM3JWMnVB?oc=5",
+      "publisher": "녹색경제신문",
+      "publishedAt": "2026-12-27T16:13:15+09:00",
       "incident": false,
       "relatedArticles": [],
       "relatedCount": 0,
@@ -213,7 +671,7 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Id2xuR1FvR2c0XzRmR0RWTmRzZExsZ2VRNlBaR1ZNRTNCRTVJMVlDYUxwQ0F4WXgwanpmb0hBaThYNC0xLVJKMUxvaGVvRjhOQzlvbkY5cnlOSjRBek9fNEF4amU1VDFR0gFrQVVfeXFMTk1GWmE2ZmpPemxESzVBWFR1eUxVYkZlU1dCZzdYaWpzbGkza2Q5MzRxSU9xS0NhWWtpYlMtUWNHZXd1RG9VVEpWM0l1U1UtcWVaWUYwX3VCM2lQS3ZFR1JjNURxMnJaNmVoU1U?oc=5",
       "publisher": "서울매일신문",
       "publishedAt": "2026-12-27T16:06:22+09:00",
-      "incident": false,
+      "incident": true,
       "relatedArticles": [],
       "relatedCount": 0,
       "relevance": "지역기사"
@@ -224,6 +682,17 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kOENtT1AyMTQ0eVY2WGp2bFluUnFuYmNZUFdPeHpUa2gyczRhZ29tYVJueDJCY0oxUzhMQWlKMWRsZXhnWTZHT20xaGJxcDFWcC1sc2hLbnYzQ1ZZaHJiclZSaEJUbTVW0gFrQVVfeXFMUElaYUlKeXRuc29hQ2Fyd3E2REc2b0FRRjFWMkgtZTV0RWxIdEx2OXpEUHhmdU1KbEtidUxrUVk2Z181bC03M3JMRDBwNjJUQndrNmhVZ1k1c3NGaEtnY1Z2REpqTW1ZM292T28?oc=5",
       "publisher": "서울매일신문",
       "publishedAt": "2026-12-27T15:58:47+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "오산",
+      "title": "[현장에서] 흙먼지 덮인 오산 외삼미·북삼미로… 세륜시설 무색한 ‘도로 위 비산먼지’",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBscmFPZWQ3Q2kxWFRZNXM1LU1IcmxqM2p4MW83Y2tvcnYtNXRmdFBjSlkxdDU4bXJ1R2h1R3RBczZxdEJpS2JWTkROMHlwUGg3ZW5BTExXSmdkWXg2Y2NHN3Vn?oc=5",
+      "publisher": "경기신문",
+      "publishedAt": "2026-12-27T15:56:44+09:00",
       "incident": false,
       "relatedArticles": [],
       "relatedCount": 0,
@@ -241,23 +710,36 @@
       "relevance": "지역기사"
     },
     {
+      "city": "화성",
+      "title": "정명희 화성시의원, 크리스마스 연휴도 반납하고 거리로…‘조희대 탄핵 반대’ 피켓 시위",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZE9sS00zMXFjQndjVzFkVEYxQUZDOU9LR0ZmNzJtV3hMZUx1SUVWemhhV0o1cXpUVnY0QWl3NXZXUlNKOTE3bDNXMUdiSTZqTmotVnBZcUU0OFhBSzc0aTl4SG85Z2kwajJuSXJjemhOV1ZDTk5FZ1hmTjNUcVl3WmxDWThEZmEzVWVSRXhpS1ctUQ?oc=5",
+      "publisher": "화성 투데이",
+      "publishedAt": "2026-12-27T15:43:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
       "city": "수원",
       "title": "[인사] 수원시",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95dTJ6TXpjc2NMbWVCUlAwS0gzamoyY3NvT01vNWFjcUwyMUhybkhQNnllcGJiWExrTWRVSVBXTXlLVkt1QUd3ci00blZsWG95YTFmRkJkQUhSRkNXNmpGV0J4S3A0M21qRDBrbUp30gFyQVVfeXFMTW4wTldiUkdyX3FCNXY2UzF5eHlsaU5IeTFfLWNvanNnd1J6aGFqbGlEa0JhMjF3MEdueVNXMG14Z3RoYnZOQVFJYzdrNnBNOWxfdGtyZ1ZlMmFXSU5XNXZfd0pZNXJSYnFuSVp4R09SZFh3?oc=5",
       "publisher": "경인종합일보",
       "publishedAt": "2026-12-27T15:40:19+09:00",
       "incident": false,
-      "relatedArticles": [
-        {
-          "city": "수원",
-          "title": "[인사] 수원시",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KZS1qRlpJSmhwMmRDamxPTTF5QUl5R1duTHlQNE93YzUwamV1SVl3VVNoVUc3YXVVMFM2N016d29aOXFmN2VYRnBORHV4RHpzWUVENDVZc0cwZHdw?oc=5",
-          "publisher": "뉴스핌",
-          "publishedAt": "2026-12-26T10:51:00+09:00",
-          "incident": false
-        }
-      ],
-      "relatedCount": 1,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "용인",
+      "title": "용인특례시 ‘사랑의 온도탑’ 오름세 ‘후끈’",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrRVBBR3pITWhqYnJYNUpINDlPZzVEQjlReGE1N1lwQ0hKRUdDTE5jVmZNM1diZGw4QzJBYll4ZDV1QVlhd1hXQzVXdFZ3blk2aWdCQ1luX09IRFUySDZKUTNCYmFrNDRI?oc=5",
+      "publisher": "경기중앙신문",
+      "publishedAt": "2026-12-27T15:26:20+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
       "relevance": "지역기사"
     },
     {
@@ -405,26 +887,6 @@
     },
     {
       "city": "용인",
-      "title": "용인시산업진흥원 소공인특화지원센터 지원기업 대표 2명, 중소벤처기업부 장관상 수상",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ga0pyZTlhTFZXdFg4TERua3NQTmNMNjVydUszQXg2eTZiREloNU9aQ3FCZDJkeU81MGczMDFvN0lXNjNmc09ZVDlvN3ZQWHlGNTdnUHpYb2tROHdGdDFmM3V3U2gtY2dMRFVUbFBycXA?oc=5",
-      "publisher": "산경일보",
-      "publishedAt": "2026-12-27T14:13:42+09:00",
-      "incident": false,
-      "relatedArticles": [
-        {
-          "city": "용인",
-          "title": "용인시산업진흥원 지원기업 대표 2명, 중소벤처기업부 장관상 수상",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuYzU3S2d2b01oZUtXRUtZX2tQNjRzdWozMV82QXBXcV8xUkpFNEJhWmN2X18taHJuMFgteC1SaGdCZEVxcmV6T3l4ODVzdWZLejVIYzFFbFNXOURTREZJQllSV3ZveTlveWM1dmdR?oc=5",
-          "publisher": "국제뉴스",
-          "publishedAt": "2026-12-26T08:40:51+09:00",
-          "incident": false
-        }
-      ],
-      "relatedCount": 1,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
       "title": "용인시수지장애인복지관 부설 주간이용센터, 장애인 예술활동의 폭 넓힌다",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBkX2tBOExzNUFaV1Fydks0ekVrcjNKUlNLWDc4Mzl6Um9aOTFIdm0xcHJfdjZ3cDVhRlpGMi00TVVOSHM?oc=5",
       "publisher": "뉴스팟",
@@ -491,21 +953,21 @@
     },
     {
       "city": "화성",
-      "title": "화성특례시, 동탄2신도시 신규 나들목 설치 본격 추진",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VV1VDUmxTSF9YTkJFUllxeFJvenJjWHhJY0xJZ2ZkbVdRSy1jRnduclhfQkUzS25rRmpTajJ3XzFoLWpLcWlnN21IWDd5b3BUWkxXU0dPY1N3ZUI2NUpuWnJiOW1UTTc3cXU2UFdQazgzZw?oc=5",
-      "publisher": "웹이코노미",
-      "publishedAt": "2026-12-27T13:42:15+09:00",
+      "title": "화성시, 마도~송산고속화도로 민자 투자로 건설",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mZkJQUnFOWThQY2ZBM0J4N1pwLXFuUnBqRTBUOW1mZFdlTWhiSnZRRWV4VExkSV9qdjExOUpMQWpSVEFnSlpmZWw1by02Y0RIcmZRR3dDTGQ4NnFtWmFmc0lPT1A5ZEctdVA4b2Jn?oc=5",
+      "publisher": "아시아투데이",
+      "publishedAt": "2026-12-27T13:33:49+09:00",
       "incident": false,
       "relatedArticles": [],
       "relatedCount": 0,
       "relevance": "지역기사"
     },
     {
-      "city": "화성",
-      "title": "화성시, 마도~송산고속화도로 민자 투자로 건설",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81OGtuR3UwWklDY2Ixb01iSEItNHJHejdRSDV0MGdSTjZwZFdvVkxiYTZUUW1fTTFCUkFGaENEZ1EtQTB1dzRoU1EzWUFEVlJYaUxUZ25YcDV3WDVKUWptNnVEaG1BU3NWRUlkMA?oc=5",
-      "publisher": "아시아투데이",
-      "publishedAt": "2026-12-27T13:33:49+09:00",
+      "city": "수원",
+      "title": "[수원시 프로필] 황선미 여성가족국장",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjWGdFZXE5Tl9MR3lPcjdibTlJTTFYZEJfbHk5ZnVLSlB4SEl4dVM5Q3pXTmZTdndBYmxMTGMzYU1yV3dsZ1dRc3NsOVhPTG9VaUhCRHZOdVBBdF9vRjhoT3ExY1dHQ1VqV1BDNnZwaw?oc=5",
+      "publisher": "기호일보",
+      "publishedAt": "2026-12-27T13:28:00+09:00",
       "incident": false,
       "relatedArticles": [],
       "relatedCount": 0,
@@ -524,8 +986,30 @@
     },
     {
       "city": "수원",
-      "title": "[수원시 프로필] 황선미 여성가족국장",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjWGdFZXE5Tl9MR3lPcjdibTlJTTFYZEJfbHk5ZnVLSlB4SEl4dVM5Q3pXTmZTdndBYmxMTGMzYU1yV3dsZ1dRc3NsOVhPTG9VaUhCRHZOdVBBdF9vRjhoT3ExY1dHQ1VqV1BDNnZwaw?oc=5",
+      "title": "[수원시 프로필] 김금자 장안구보건소장",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRXE5ZkgxWnBLX1pvdVlvVE9uQ3AtN056ekhQT09qVmEyalEwYllBT1VubHdNMmNaM2NpbGRLTFlhTlo3M0FTcGc0REVoOUx2cXFDbVNHRjV3UDlGQTJTZFBaVkhiSjA3RTFPM2FDNA?oc=5",
+      "publisher": "기호일보",
+      "publishedAt": "2026-12-27T13:28:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "수원",
+      "title": "[수원시 프로필] 김병수 안전국장",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOWnp0S3U1ZVZDZ3JYQlBWUndNN3pXMFh5dV9zSHhFT3NzWGVnM3NrODZzV3ZtajV5OVdac1BLMDZiZUs5SFU3cGsxMGp0LThFejRLYmRGU1pCWG9fVnd1SnE3dmhXQnQyTkJaMFF4cw?oc=5",
+      "publisher": "기호일보",
+      "publishedAt": "2026-12-27T13:28:00+09:00",
+      "incident": false,
+      "relatedArticles": [],
+      "relatedCount": 0,
+      "relevance": "지역기사"
+    },
+    {
+      "city": "수원",
+      "title": "[수원시 프로필]이계석 대민협력관",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FUXlrRFYwSWpNUEVSUmszTHpNZzZ3V0dRQmFOZjFRb1hTdjdnNkVjT2lLdTl4WGlKREUteEZEcTFqMGRabTVOU25Ea1dNcWxrbkJNalFpbWZfaEd5TmcxczNtRlQ1b2tLSGZUM1doZw?oc=5",
       "publisher": "기호일보",
       "publishedAt": "2026-12-27T13:28:00+09:00",
       "incident": false,
@@ -557,41 +1041,8 @@
     },
     {
       "city": "수원",
-      "title": "[수원시 프로필] 김금자 장안구보건소장",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRXE5ZkgxWnBLX1pvdVlvVE9uQ3AtN056ekhQT09qVmEyalEwYllBT1VubHdNMmNaM2NpbGRLTFlhTlo3M0FTcGc0REVoOUx2cXFDbVNHRjV3UDlGQTJTZFBaVkhiSjA3RTFPM2FDNA?oc=5",
-      "publisher": "기호일보",
-      "publishedAt": "2026-12-27T13:28:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
       "title": "[수원시 프로필]황명희 생활비절감추진단장",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xTTV4eFJTWEd0cERPMlJWUTZ2NWRPQlJIVGpNcU9veTBtNVdPa0pnUXE0eTZobXJaVzZ5eEFDLWtiSkxpN3lpZ2tvN3EyU0M0bGpxVmJpRzM3N0tybVREamlOTmJnY2t0UVBmdHlmNA?oc=5",
-      "publisher": "기호일보",
-      "publishedAt": "2026-12-27T13:28:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "[수원시 프로필]이계석 대민협력관",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FUXlrRFYwSWpNUEVSUmszTHpNZzZ3V0dRQmFOZjFRb1hTdjdnNkVjT2lLdTl4WGlKREUteEZEcTFqMGRabTVOU25Ea1dNcWxrbkJNalFpbWZfaEd5TmcxczNtRlQ1b2tLSGZUM1doZw?oc=5",
-      "publisher": "기호일보",
-      "publishedAt": "2026-12-27T13:28:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "[수원시 프로필] 김병수 안전국장",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOWnp0S3U1ZVZDZ3JYQlBWUndNN3pXMFh5dV9zSHhFT3NzWGVnM3NrODZzV3ZtajV5OVdac1BLMDZiZUs5SFU3cGsxMGp0LThFejRLYmRGU1pCWG9fVnd1SnE3dmhXQnQyTkJaMFF4cw?oc=5",
       "publisher": "기호일보",
       "publishedAt": "2026-12-27T13:28:00+09:00",
       "incident": false,
@@ -671,7 +1122,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15aU5wN1RqQl96VVhwRlJialhyLWlWTDRwUVctSDVDMGJSUmZqdnlVZHE2RnlGYmJSemtmeDdCcEZOdGhJeW1ERF8xNjBNLV85N1VFVkNNNG9QYktST0hmY19R?oc=5",
       "publisher": "경기신문",
       "publishedAt": "2026-12-27T12:59:18+09:00",
-      "incident": false,
+      "incident": true,
       "relatedArticles": [],
       "relatedCount": 0,
       "relevance": "지역기사"
@@ -679,7 +1130,7 @@
     {
       "city": "용인",
       "title": "용인시 ′사랑의 온도탑′, 성탄절 맞아 ′이웃 사랑′ 손길 이어져",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02emJSRndIZ2ktQlBhRWM2R1JReHVvclNlbTBQZkF4T0xRc19vTV9zNzlMZWNIb0NzYzJsd01SSHVUOVNMdzFkZFdXZFdDa2NLbUtz0gFTQVVfeXFMTTZ6YlJGd0hnaS1CUGFFYzZHUlF4dW9yU2VtMFBmQXhPTFFzX29NX3M3OUxlY0hvQ3NjMmx3TVJIdVQ5U0x3MWRkV1dkV0NrY0ttS3M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sY3RZcHF0UHpYVHFqZFMxdmQ4OGtkMm9QRTlyQUMxSjFKeGg0eThjcUluMTlwOGJTSGJ4Y2xpdXBIUlc1Q0xuLVZvN2xhQUtsZXdEckNuZHBtVmhB0gFTQVVfeXFMTTZ6YlJGd0hnaS1CUGFFYzZHUlF4dW9yU2VtMFBmQXhPTFFzX29NX3M3OUxlY0hvQ3NjMmx3TVJIdVQ5U0x3MWRkV1dkV0NrY0ttS3M?oc=5",
       "publisher": "KPI뉴스",
       "publishedAt": "2026-12-27T12:53:40+09:00",
       "incident": false,
@@ -737,17 +1188,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YdmtEOXlSQ0Z3X2oxczRRN1JPMkktOWV0QXFZYXRQOUVmRFhtMm1kaktibF9NQ25wcEhoeDdYdDBMUU9URmsyVHdmeHRGQWRkX2I4eTZaU3RaUzB0N1ZDUmZtcHlKQi1SSHc?oc=5",
       "publisher": "경기도민일보 미디어",
       "publishedAt": "2026-12-27T12:30:40+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "경기도, 수원역 인근에 24시간 이동노동자 쉼터 마련",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xWEcyaXpsMmc3aWZfaldBYlRlM0kzMEdjVDJ3cE5BbXFFczlBU0IzaF9yMjhJcWRuVy1ZejBDa0tpY2hpZUZ1UE13?oc=5",
-      "publisher": "경기뉴스미디어",
-      "publishedAt": "2026-12-27T12:24:00+09:00",
       "incident": false,
       "relatedArticles": [],
       "relatedCount": 0,
@@ -1176,33 +1616,8 @@
       "publisher": "뉴스인사이드",
       "publishedAt": "2026-12-27T07:03:45+09:00",
       "incident": false,
-      "relatedArticles": [
-        {
-          "city": "수원",
-          "title": "[오늘의 날씨] 경기도 수원시 팔달구 지역 날씨 및 주간 전망",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80cXAxRUhHX1NHZlVlMnNlWW9SZVZBQWQ1VkhfY1RZa1YwZENVMU9yM1pyX1hMRjRGMkRSX3dKcUI3TFhuRVgxNExXeWpzRHg2UzJoeHZSaGl6YVJZb1dxSHdIWlhVTTNCSkRYMU93?oc=5",
-          "publisher": "뉴스인사이드",
-          "publishedAt": "2026-12-27T07:03:42+09:00",
-          "incident": false
-        },
-        {
-          "city": "수원",
-          "title": "[오늘의 날씨] 경기도 수원시 권선구 지역 날씨 및 주간 전망",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sUVNvUEY1a29FZDBrenUtNWdWV0R6ZXd6aTJxaVg2U1Y3VVNtX25oS1k2UDVuY3VTcmN6RkUyQ3d6OWRseEdqaG5wNVlzOXVvZVk3cDhSMDBSbXB5WFdoOTZsbTlYazVXUHdVQ1FR?oc=5",
-          "publisher": "뉴스인사이드",
-          "publishedAt": "2026-12-27T07:03:39+09:00",
-          "incident": false
-        },
-        {
-          "city": "수원",
-          "title": "[오늘의 날씨] 경기도 수원시 장안구 지역 날씨 및 주간 전망",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aQ3RJaVZlVjBnMW83M0hHVHpPcjd2TkJ4aWg2TDVwS3ZJX1ZwMHpDc2gyQzNTU0txWmZCVmhRTVdUYnpQYUhWbGFKZWo5WWFSZWdIMUJzUGU2NWQ3M2xVdmVtMXdKZHJNVVRoX0xn?oc=5",
-          "publisher": "뉴스인사이드",
-          "publishedAt": "2026-12-27T07:03:36+09:00",
-          "incident": false
-        }
-      ],
-      "relatedCount": 3,
+      "relatedArticles": [],
+      "relatedCount": 0,
       "relevance": "지역기사"
     },
     {
@@ -1233,17 +1648,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfQ1JZdUg4MGQ0ZW43V1paaHQxVHQ2MXdfdlBEM3lDRXpyNWxBQnF2UWo5cjdGZGREN0k5THN4bXRsM1ZSSWl0QktaSXN5V3Vka0NncGJzZmJhblVwVHY0UWFNX3NrOEJ1dEF0eEZCRQ?oc=5",
       "publisher": "서프라이즈뉴스",
       "publishedAt": "2026-12-27T06:06:45+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인특례시 ‘사랑의 온도탑’ 오름세 ‘후끈’",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMlI0bGZ3NzRwdS0wUEVQWjBLcFlRS0dBazJWY3hyMmZSS2Jldzd5ZWVtZUtCemEtZXRPLUpJcG1kLS1nbTFRZkE3enFtZVBQNFdpb2gyTEJvakFRWHhhSjFOcHNsVTg?oc=5",
-      "publisher": "환경in뉴스",
-      "publishedAt": "2026-12-27T06:05:33+09:00",
       "incident": false,
       "relatedArticles": [],
       "relatedCount": 0,
@@ -1305,50 +1709,6 @@
       "relevance": "지역기사"
     },
     {
-      "city": "용인",
-      "title": "기업 지원 넘어 아이들 겨울나기까지…용인시산업진흥원·기아 '온정'",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQVno2WmRIZ3hNbjFNejh1R1BtekNQV0tGaXJmS2dfM3BmOW1wRXJLWjZMeUZwY0oxWDlpMU81cFN4N251eEpNOG90LXdGUQ?oc=5",
-      "publisher": "전자신문",
-      "publishedAt": "2026-12-26T22:39:31+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시산업진흥원 지원기업 대표 2명, '우수 소공인' 중기부 장관상",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rWmhya1F3X2l1M1hiNVBvbmMtb01yY0R1UjRBVUdKdHJUTzh3Tkk1bDJMTGFxY252QWdFeFgtZzA3UndybVB2MTJaM2dwQQ?oc=5",
-      "publisher": "전자신문",
-      "publishedAt": "2026-12-26T22:34:27+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시청소년미래재단 처인성어울림센터, 청소년동아리 YOUTH:UP 해단식 성료",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE91aGpWRERhVHZaMkhMbjRaQnBkSmIzTDliOGhnWWRRVkNaOG1LNFN2SkRuYmljdmlMZ3Q2ZDBaNFA?oc=5",
-      "publisher": "온투데이",
-      "publishedAt": "2026-12-26T20:06:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시·UNIST, 반도체 AI 리더 과정 6기 배출",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40YzV3dzEwNzBnOGdpNW5CaVU1bFlaU3dwbjQyUWw3MkNoVEtsV29LaDJjbFAxdTEtdENiMWY2LXRDT2Q0RTN6bUZBaTZMMkJNOTVGMHJEZTVqbl9DNVJJSTQ0T1hlRkR5V292N0s0NTFiMG8?oc=5",
-      "publisher": "동방일보",
-      "publishedAt": "2026-12-26T19:46:57+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
       "city": "화성",
       "title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1lTa0xjQlkwU3U4R21yZXBMd1Q1cTJjTm95ZXRGYmw2WWdBMkZCb1k4SzJhNUZFbF9YMjMtWW9mYzlmYmJKZi0tRGhXZjQ3SHRHbUpFcXMyS3FzbUVFadIBeEFVX3lxTE9oby1QRWZTRG1ERFR0UzFIZWhoNHJodFJhRjdpY1BObU45VmJtMkNDbURRQUc5NER3VzJjUXpIZjNCNFhFY3FlcGw5bkRmWWYtbEdVUjR2dGlLOHczRXY1MzdTVktJODRsTUdVbTk1VGtJUW44dUdzYw?oc=5",
@@ -1365,534 +1725,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wVDVpb0VFVUdfWFY5NDl1NGZmcEt6dzhNVUdWX0JWZHp4TFFxQTduRGpzYUFMdXNaRWxNeHBBRHg3NUxHNlhHa0NTUVVSUQ?oc=5",
       "publisher": "전자신문",
       "publishedAt": "2026-12-26T19:13:28+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "데이터도 품질이 경쟁력…수원시, '공공데이터 품질관리' 행안부 장관상",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mbDNlR1pZWVV3MkJRMVpEWUZsS0dKS1lhbjJfNUIzV0plajV3NU1LZkw4UU1kelFwanlsbk9XYlRJUk1wc0dmSUt2VDZ6QQ?oc=5",
-      "publisher": "전자신문",
-      "publishedAt": "2026-12-26T17:45:42+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "오산",
-      "title": "오산시의회, 삼성전자 하수처리수 활용 점검…오산천 환경영향 검증은 과제",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3djJxQmdXbGNTa3l1aXJuUjZ0TTBlVW95dDlkTHRjZDZPU3I4bHVoSldQVDVwdjI3djhGTFV4YjZqUklpMGwwMmYyb1dSU0lGY2ZveHkyZHdDZl9qQ2J4b0dSVQ?oc=5",
-      "publisher": "중도일보",
-      "publishedAt": "2026-12-26T16:57:39+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "오산",
-      "title": "오산시, 민생지원·주거관리 분야서 행정 성과 잇따라",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xbXVBOTM1bmp4ZE1XMHZWZGozaWs3UGhDSUZEVEp0QkxleUtNazR0WHR2YTJsanZHMHJpVzlINGZsZGhzLVlITGZsMnNZQjItX0U5WjRtTElJMVlXeFFEZEhSaw?oc=5",
-      "publisher": "중도일보",
-      "publishedAt": "2026-12-26T16:50:45+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "유재광 수원시의회 부의장, 경기혈액원 헌혈홍보위원 재위촉",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tNFZSWlc4bDJkdGpBWDRabFUzSVV4bWlCMlMxUmFWdUwtZ1ZGX1J1d1NZTXR6eFRlVFVudHlnSzZDLTc0ZnFjVXdoUGxWc2wxNk9TZWFHbkFkdUNac2trRXdn?oc=5",
-      "publisher": "경기신문",
-      "publishedAt": "2026-12-26T16:26:03+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인 2026년, 처인성어울림센터 청소년동아리 ‘YOUTH:UP’해단식 성료!",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80cFc0b2tEYm5PWTQ1TzFYcC1tS1Y1NDdTYldMYlY3WkVTc19yLTRlOGtnLVF3VjdNYm5iN0p5ZzZMX2ZPeDZxY2JaOXRfNmdmVWlXRkhnRFJBZHl0YVdsUEJveGt2ZUlmY2hfdnVHLTd3S0cy?oc=5",
-      "publisher": "경기종합뉴스",
-      "publishedAt": "2026-12-26T15:20:28+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "수원시의회 유재광 부의장, 대한적십자사 경기혈액원 헌혈홍보위원 위촉",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0Rm5idk4xNFJIbzFnRHdsc21hY0EydktwRkM4QjNnMi1PeXBucHdnQTlsWVAzZ2l5Vm9YVDAtTFNKR2ZGa0xBU29GeW85Ul9nNWpXY20tQ3RXQzl6UkJSSTVNbzlQQmM?oc=5",
-      "publisher": "검경일보",
-      "publishedAt": "2026-12-26T15:11:22+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시 처인성어울림센터, 청소년이 직접 만들고 이끈 동아리 활동 결실…새로운 도전 이어간다",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43UjlFRVBOYm1fRmcydG8wdUxjSjVXOFYweEdVQ21EYklBMnVkNXYwdlpjUE4weC1QblR4UVdCYlJnTXdEeGtYbVJTVDlzYm9IQnNBdWdNOGVmempycXR0dWxNdVV1X3o50gFsQVVfeXFMT05xNUFYTmtkVW1kakQxaF9NMmpsajJMdVU1TGxXOTNMOUtwUWFHbUxpaHV5RW5mUlhQb3VWczhfeG1kbWxxREVtcGdLM2RkRnZNSFBDQXZseWtJTEtvT3ZlMWN1Q2FVa2FkYlZK?oc=5",
-      "publisher": "필드뉴스",
-      "publishedAt": "2026-12-26T15:02:47+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "이재준 수원특례시장, “수원 돔구장, 스포츠·공연·문화 아우르는 경기남부 랜드마크 될 것” > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wUGMtMjZ5VjBGWG01aDF5ZlR0dWFDUnJQWU9PWm5yUXdSRmhTNTRPdElYLXNyc0JaODBFaDdvLVg2Z1FzYU5CNnlsdw?oc=5",
-      "publisher": "더코리아",
-      "publishedAt": "2026-12-26T14:51:30+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시의회 오수정 의원 대표 발의 ‘용인시 인공지능 기본 조례안’ 본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSQ0VMVHpGMVRqM2FORW1mTTZvckpvMjluYVpORm9nZG1xekhrT0o3SlRzbEN3NlZreXhvSXdlUUozTTBJck9EMnRYaExhTW02NXZVc0xrNnl1OFV6c2R5RVhENE5DZE0?oc=5",
-      "publisher": "검경일보",
-      "publishedAt": "2026-12-26T14:44:37+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시의회 이교우 의원 대표발의 ‘용인시 특정건축물 정리에 관한 조례안’ 본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUTzBpWmFhRlEwSHp6TkhxVlJMNDdwYUJOb0RIc3pQa2ZrWXRZYTNONkJkbERhWkQ2eHhwSDNrZFdCTWlyUGhaVmJjSzk4bjBULVpZTzFhTmVqTzEzaVJGNjc4N3NVaEU?oc=5",
-      "publisher": "검경일보",
-      "publishedAt": "2026-12-26T14:41:52+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시의회 김길수 의원 대표 발의 ‘용인시립장사시설 주변지역 주민지원기금 설치 및 운용 조례 일부개정조례안’ 본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NZTV3ZV9HajZ3WGhvdUFnZ2JlVkdBbVA2bzhtcXYtNDBTS1JKaHp2aXdVeTJ5WnhzeW5nOHZMaUxEem9HajhsWVBCRUxDaXZQZHF0ZDRoUEc5ZzRmckltczhZSm1hZDQ?oc=5",
-      "publisher": "검경일보",
-      "publishedAt": "2026-12-26T14:37:56+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시의회 이상욱 의원 대표 발의 ‘용인시 출생 미등록 아동 발굴 및 지원에 관한 조례안’ 본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vOElwTmtfU0h0WVR1LXcwendTN2pXOVZWWmwzS3RVVi11aXdjUVVDU04xbVNMcmE2cGE5OXlmSzRwTEk3azQ3OTduOUVrUmN0eDZEX2RmVHVLV1ZzY3pXQVpzMFhxYUU?oc=5",
-      "publisher": "검경일보",
-      "publishedAt": "2026-12-26T14:35:37+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시의회 변유선 의원 대표 발의 ‘용인시 결혼친화환경 조성에 관한 조례안’ 본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRZG4xQ0RwNUNBMzdDSm9GWEFZSU03R2tLbXNwNGpwLWJIWDVPWG5FSk1Qa3dTeWFLV1hDQi1TYVgydnU0VVBrNWdRQ3RoS0k0eHhHc3J0OEJyMS1sLUZfVFdwRUZucUU?oc=5",
-      "publisher": "검경일보",
-      "publishedAt": "2026-12-26T14:33:10+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "송산그린시티서 동탄까지…화성시 동-서를 고속도로로",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoSEhGSG9XWE15Ny0wUXpSZ0hfdk03VmFTdE5Reng2THFzdko2TFBzc0hFNDVnMmhRaGFTM2ptM0dKR3ZzZzNldG1ZTjQ0bXp6SDl2NmtnMVJBZTlKQl9iM9IBeEFVX3lxTE5OUFdFSmZwU0prT2dnWG1DQmxpUmZWeEluZXhqcHJ3TWFqZDJ4dnYya21GeloxdVpuODBQam85VU9UdkpHLUpHeXlabU9Ua05ETEJNRll3dlVMclZaQ3B0c1ZrQXZsRERWdmZPMlUzNjZQQjdQQ3VDOQ?oc=5",
-      "publisher": "뉴시스",
-      "publishedAt": "2026-12-26T14:15:07+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성시문화관광재단, ‘2026 생활문화예술 플랫폼’ 시범사업 성료",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zSGRERVV1OE9ZLUtGMjMzVU5nYVpiQWZLV1dkNU56c1BqcjFXNGxERFJvd0Y2SDFhU3d3c0RFLVhFVmZsc1hsaUd0eF8?oc=5",
-      "publisher": "모닝투데이",
-      "publishedAt": "2026-12-26T13:14:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인특례시의회 강영웅 의원 대표 발의, ‘용인시 산후조리비 지원 조례안’ 본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zaFdoVlZORnFZdlJ6bDMycnViSlhaUmh6TnQyNzI4LTgxejV4YjR0aWg0NjRXeENXYnM1YmFYV3FhNnpnMkEtcUctdGg4ZVlQWXhfQ1I4OUdMYWxfQWU5R21KcWZ2Skxl?oc=5",
-      "publisher": "광교신문",
-      "publishedAt": "2026-12-26T13:04:17+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성시문화관광재단, ‘2027 화성아트홀 신년음악회 우리의 새날’ 개최",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55TkxjUFBrZXUzZk5QSjJmN2dsN0NLRHF4VndLQWRKUHlsbFJTMVlUV0RSaUtDYmhxemhzYzFYZ0xRdnZNNDlqeGV6T3E?oc=5",
-      "publisher": "모닝투데이",
-      "publishedAt": "2026-12-26T13:03:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성특례시의회 권영학 의원, ‘화성시 청소년 중독 예방 및 치유 지원 조례 일부개정조례안’본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wcnJwOWQ5cmN5WC15NGdLUHhUQ08wTVU2OEg0M2RZbVQ1ckRVX3JrZjNmckNuU1VqYXdtX09zTFctbjJJMW16b2QtaHhBemxGWFpzUldTYllaRlhWSGExcXg5QjVQREh3?oc=5",
-      "publisher": "광교신문",
-      "publishedAt": "2026-12-26T13:02:22+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성특례시의회 이은진 의원, 동탄5동 복지관 확충·생활돌봄 유지 제안",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5d21ZV0d0aGtvN1h0ZDY1b0RIcUVYdTd0bkhUT0hYZFhRWXhGS0NWdDJFM3M4M3IwcDNIXzhNV3RTbUs2Y19VaWhsdm92Z0w1ekVhRnRjWXVXcFZRTFBQRkFlWGV4bDZxb3l3WWx3?oc=5",
-      "publisher": "뉴스타운",
-      "publishedAt": "2026-12-26T12:34:28+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성특례시의회 장동희 의원, 동탄역 교통혼잡 해법으로 지하 환승체계 제안",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtSEtKTlBuWU83Rl9maXJvdFR0OWlBdUMweE1oRWFqT3dtb3pRam40OWx6bXBZUHBiVWxiUGM2U21JeEJBV1UweE8xUzlvMnlKYlJmdktkWUhTY0xVUDdkcldzU2hPV1JLZzVHVWtR?oc=5",
-      "publisher": "뉴스타운",
-      "publishedAt": "2026-12-26T12:28:30+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "수원시국제교류센터, ‘수원시 공공외교단 13기’ 수료식 개최…14명 수료 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14NWoxMWlBQl9xOUxjbHduVWh6WHJVNG1rSVFkd1ZlWVZpLUNTU1hRUVltOEZGNkw0NzlBR1hhOTZIdlAtQ3pTd3Rmbw?oc=5",
-      "publisher": "더코리아",
-      "publishedAt": "2026-12-26T12:28:07+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "수원시 자치분권협의회 2026년 정책토론회 열고 실질적인 재정분권 방안 모색 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lYkFpeGZSZUN1Wi1JTmNGOUF6cGUyZzVkMFJnZWs3ZEZub2tTTk9BZ3FNaUJjWmFiaWRwV0xRQWZXc3JwVFBkSE50Yw?oc=5",
-      "publisher": "더코리아",
-      "publishedAt": "2026-12-26T12:26:55+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "수원특례시 , 기후부 주관 ‘제12회 그린시티’ 선정… 기후에너지환경부 장관상 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05d1NnVUdacF9QZHFOT0YtV1hnX3dFY0RhclpVbVFHZ0ZJeGIxQVVxYU82dFcwR3M2TURLWElob1k0a3VyOUdVN1BvSQ?oc=5",
-      "publisher": "더코리아",
-      "publishedAt": "2026-12-26T12:16:26+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "어촌어항공단, 화성시 해·내수면 수산자원 조성사업 완료",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByMGYxSjl6YjdEaVpUMG5IaXZUUVJXRm1aaEhvU3hwTnVyWFJ5TkZGSnJ0bnRDM0k3MHk0clJ3S0x2SkpwVlRnTF94OFRsNU5DWnZfb2lxeldPN1ZDc252NFRORnZXSUU5aFNJ?oc=5",
-      "publisher": "BBS불교방송",
-      "publishedAt": "2026-12-26T11:58:48+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성특례시, 동탄 고속도로 나들목 신설 타당성 조사비 확보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVDFOV0pUWi12WkItS0ZkUDNsaEJ3QVRya3VTM0hNel9EOHc2Ni1mYU4wZEhtZ3ZSYzRfVllHY1lLdnREa1dGbGhMXzI4S1hab0RGQkY2UXFMV0tkenVnOWt4QTBXQXR6TTlYRGtn?oc=5",
-      "publisher": "뉴스타운",
-      "publishedAt": "2026-12-26T11:48:02+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성특례시, 마도~송산 고속화도로 검토…송산·남양·동탄 연결 구상",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YSTJRc3R6QXFiQzloVm01Vjcxd3BDOTBrMUN2MmFyaWs0ejR6Y3hPajBKYlU4NjI0bGpCb1JlcEpVTnhoRThZT2FTemRBN0VfNHhwUWJhVGZRTEJ0a3kxbUl0SVMwWm84di1IaGd3?oc=5",
-      "publisher": "뉴스타운",
-      "publishedAt": "2026-12-26T11:44:39+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시의회, AI 활용 ‘의정혁신 방안’ 모색",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iS2tIcWpQM1FkM3RBTlUyTjMxTjg2YXdiRG5seDFiWVloajVsNmZmeDltSGRuSWR4VlBzN21hX0I2eVZnbTVvN1ZlRmRSVWtqR2VZdjRDV2hjLXFRXzdzYy1vMHdtNW02cno3V0VFRVQ0UQ?oc=5",
-      "publisher": "스포츠동아",
-      "publishedAt": "2026-12-26T11:30:36+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "진보당 화성, 남양고 급식 직영확정에 환영 성명!",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vOVRhWnlKOWEtN09GM2o2VS1SSEhRVWdRN2h6bTBSNFktcnJldWhRMFdOcGlid2x5TnRBclpuT2J4YzJrQlMydENucURYcDBGc3dnbnhmMzVKdkRDUjd2MmdodkdKZw?oc=5",
-      "publisher": "화성저널",
-      "publishedAt": "2026-12-26T11:25:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "눈은 적치장으로 제설차는 현장으로…수원시, 제설 거점 총 26곳 확보",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LR1JZaURjcUFiUkxoYm8yVm91VWlQRlVySlNzRXh3UEVHV0xQT2JHdHIzdkVDNFZRR25CZHlzSGg2alY2LXdGQ3VmczZuUQ?oc=5",
-      "publisher": "전자신문",
-      "publishedAt": "2026-12-26T11:23:58+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "아크메르 동탄, 화성시에 역대 최대 규모 공공기여금",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON2xIRE1UR3ZtOEZxMnJONnlKdHVXMm5iWTJTbVJrRWJVRm5XQVdqSk5mZktCT29YNlpEOXVTMVFYZEVPenBUeTVlSWVZSkVMZVhucnlORGdSS1BmdnhxOHp0LTM4b2tBQTFZU3F1U0lkMGVGamlEU0dQRHEzbjRqdzJDMA?oc=5",
-      "publisher": "글로벌이코노믹",
-      "publishedAt": "2026-12-26T11:23:31+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성특례시의회, 오문섭 의원 “노후 급수설비 관리 강화...시민에게 깨끗하고 안전한 수돗물 공급”",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VTnZkT3I0Zml3WHJmeUtNUTRQZEhtMWNfaGUwdXpDQ184dUhVcldMblNIMDFhcE9aNWVNMm02RHVnanZ1N2RZUzdNc2lnOW16a3hPdC12Y1AwZkhhR2hlRy1RVkRfRGxF?oc=5",
-      "publisher": "경기중앙신문",
-      "publishedAt": "2026-12-26T11:22:20+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성특례시의회, 이은진 의원 5분 자유발언 “동탄5동 치동천종합사회복지관 이전·신축 및 분관 운영 제안”",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44YnNqZVRmQ3FKXzBCVlB3amNkbG1DUEhza2xRX3pmUWNzRzQ4U1RVbDJrRTZlYlRNX056eHdyQnAySjhucXJqbWZkUzF0SFdXQUlCQ3pwM212NXh2Vkh3TS1rbHN3akpE?oc=5",
-      "publisher": "경기중앙신문",
-      "publishedAt": "2026-12-26T11:19:12+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성특례시의회 이남근 의원 조레대표발의, 「화성시 국제문화행사 지원에 관한 조례안」 본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qanRIM1duUXBJMFRRdTg1LXJxSmVWTXVQdE5fdXNSOXNhM25naFNjVS1CNllfUFZ4Q3p2NlB3STM4aFM5Ml9HMjBzenZtYlYtb3NmV29IYnB0VkxZZG9uNzN0UlNyZExo?oc=5",
-      "publisher": "경기중앙신문",
-      "publishedAt": "2026-12-26T11:17:35+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "포항 청하농공단지 상장사 시노펙스, 본점 옮기나",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CRUxQRE8zTXBHbUdEWEhKN1NYMWllTU53ckZPVzRKQmJ5YXBZUDhsemlKYnBIUmlpRXlyZXNSQXJQZ0J4MktBVjllVWp1dHJUR0x2NWlOUTdzQQ?oc=5",
-      "publisher": "경북매일",
-      "publishedAt": "2026-12-26T11:04:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "내년 반도체 성과급 60조 전망…동탄 집값 먼저 뛰었다",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PWnR4VE1Qa3AwbjlsOXBjSi05RUhuU3FGbnJmenpENDROY1Y0NUpQNWVCdnRnZjdVdVlnZXU2NWUwQndYVUNoLTdwUm9na29tcFdjWXh3VmRTSFA5MWljT1Z0d1g4YkYw?oc=5",
-      "publisher": "자본시장뉴스",
-      "publishedAt": "2026-12-26T11:00:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "오산",
-      "title": "[MOST 피플] '아트앤하트 세교탑동 미술교습소' 전희경 대표 \"잘 그리는 아이보다 자신의 생각을 표현할 수 있는 아이로 키우자\"",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2LXNMWU5raHl6bGxjejJTRGxPSVJycmtPUWVTVlhxSDRUM1NYejJHcFBIOVJ3SE1CX2ZCblplejhETWptMTE0Y1c2cVdIaGhzd0VGdVJxRGdYRm5lSUcteHplNnE0OHIwSkV4cXl3?oc=5",
-      "publisher": "시선뉴스",
-      "publishedAt": "2026-12-26T10:55:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "동탄도 화이트 크리스마스…전국 최강 한파, 서울 체감 영하 21도",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBeHNsaW9NNHRiMGRsb01STEV5YVdTZlpISVg2SURGZzEwaHNabWlBNVI4MWVZVmFDeGw0dHliN2FxZDZPNmp0TGhndGl4OVN6SS0yQVVYZl8wamtjOTVXUFpKdks3OHlXVDM0RmFn?oc=5",
-      "publisher": "이슈밸리",
-      "publishedAt": "2026-12-26T10:23:09+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "오산",
-      "title": "자유를 위해 싸웠던 땅에서 평화를 배우다…한미동맹 출발점 오산 죽미령 재조명",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zTTZLZk5oYTlMNG5QYXd6SmlPMDM2TExuQnd0TTktVk9OYlhiV0U4cmh5UlV4ZFg2Z2NSZWpwSm0wRVJhR2JXMG50MlN2UlhPSTNBTmhqNVF1TFk?oc=5",
-      "publisher": "경기일보",
-      "publishedAt": "2026-12-26T10:00:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "수원시, 3만 석 돔구장 유치 총력…스포츠·문화 중심도시 도약하나",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VN0NfWk5HWWJmTkNEcEwxX1lnbHd2elBHRjFxdXJVZVllMTAxZ21UcmgyelA3S2Y3cTdXRnhDMHBGWnBaWTNudm5VclBRNlFsLVp0Wk43ZFBWRzTSAVZBVV95cUxOVzhLN19Jb2Z4VG1tU1pnUXczSEN5MVJOTWNBUWI3bjAxeHl1WjIxMkE0YXZfZ0ZnSWxWLWJBSnRVU1llNlBEUkJlSmJBLVJxT0V4cFJwdw?oc=5",
-      "publisher": "더팩트",
-      "publishedAt": "2026-12-26T09:51:24+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "시그니처광교 지식산업센터 관리단, 용인특례시 수지구에 라면 304박스 기탁",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40cnk1ZkdQTGI0Z3RfeFZKUGo4blFHVE1OQk9PLW05anFNU0IzdlNLNTVEOWhxT0dqWEs1dl9PTjdITGNaLUtwOHBCWkxmM0E0UFpQQkxjYl9SU3B0dW5ZYTAtelBYVjhTZlE?oc=5",
-      "publisher": "www.skedaily.com",
-      "publishedAt": "2026-12-26T09:34:06+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "㈜지알테크, 화성특례시 동탄구에 이웃돕기 후원금 기탁",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBad0JzbTJOc1N6dTlGeU5FSTRnRzBtMmtNRE9fRTJhLVI1eU5Qd29JSkVWRFQ0ZFY2cWVLXzllNmVfaFQ0WGhVYk5XYzQzTDdNTTNpajJhbmdVdHRGdGdFeXZ6WURuRVNM?oc=5",
-      "publisher": "뉴스피크",
-      "publishedAt": "2026-12-26T09:28:02+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "【특집】 화성시 위촉직 1,917자리, 심의는 누가 하고 책임은 누가 지나.. 정명근 시장·이계철의장에게 묻는다",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSUnEwWHd1OHhONlFWVGJJUTU0b3dyUTRTeW1NVjdRM0YwdTVVQUlQZ2NQRlI3NnRaQVc4ZlJ6aS1wRzRF?oc=5",
-      "publisher": "화성 투데이",
-      "publishedAt": "2026-12-26T08:53:00+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "반도체 도시 화성시, 우주항공산업에 도전장…'MARS 2026'서 미래 전략 공개",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45N29YR0RFVUY5bElfaFVpOEJuQjlwVUVwdW1CYlc5UzJ1U2VhVFBsdUV6Q08xZGRFQ0h2eGNsakJSN2VkQWplZzRXcEJmWWJTaDRSekwwWjZoclJtRV94SnFpNVRGV2Z4WWlfX0FIUlJPRXfSAXJBVV95cUxQazFmTDh0Q3BKeVZJeHpGMmRxYnk1MHhzeUU2ajM1UWFpVHg3R0QzMkdKVkgtemhJM2FxNThlMENoZzZmaW5Sd2p1WThhcmRSVDVvZFhpTk1CWnk0dW5MeDdwZzFuNVZQUVRaLWVkZ25uc2c?oc=5",
-      "publisher": "더팩트",
-      "publishedAt": "2026-12-26T08:47:23+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시 인공지능 기본 조례안 가결…시민 권익 보호·활용 격차 해소",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mTVRUR2ZiYVY0R1ZlUlFaVDFJTVpwYzVBNnlBZ0plaUtxZXlSaWtBY0Y4U1JKVE1MNGRxelFBM2tJZkZfeFVEWjBZdUNtQlhlNGUzZEt4Vk91MFloeXJpREpHM1d0bTNKQmxyRWl3?oc=5",
-      "publisher": "국제뉴스",
-      "publishedAt": "2026-12-26T08:41:04+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "심정은 의원 대표 발의, 용인시 공예명장 조례 개정안 본회의 통과",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VMDBOV08xNkYyaHU1dWdralpZY0dla3lvSlh2S0JRbEVZVE92ajVVcWVPM0tNem5HR1JoaWNMV21ta0doV29McG5EQnRDR0tyRjI5cnZmbnJqdkJ2TjZDUXdRa0JvS3ZYelpnM0dn?oc=5",
-      "publisher": "국제뉴스",
-      "publishedAt": "2026-12-26T08:40:15+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시 출생 미등록 아동 발굴·지원 조례안 본회의 통과…확인서·확인증 발급 근거 마련",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jRlN2bE1QVURSQVEyNUd4dTRiLUt5bFlyaW9KVDRsd2FUNzNrZkt4WWQwS3lsamVtRHo5cC1kQXk2S2dWWWtnbVdMdlBTa0lVN3dNbTk2N250aWY0dXlUYzNkWnA1QTVZTXBHbWhB?oc=5",
-      "publisher": "국제뉴스",
-      "publishedAt": "2026-12-26T08:40:01+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "용인",
-      "title": "용인시 산후조리비 지원 조례안 본회의 통과…취약가정 첫째·일반가정 둘째부터 최대 50만 원",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HWHhENEZYV0dqZGhyNjlpY1d2M3d0dlRpdkxuQ1pJT2Y1NFNKeU1Cdnp2SU1hR21Hd3E4dV9yMmRGRkpUaUJHUVVEZHZEZ2JvU0o4cVJhY05rVnlvOFJvZW9Ec3Bwdml5czdUd3Bn?oc=5",
-      "publisher": "국제뉴스",
-      "publishedAt": "2026-12-26T08:39:47+09:00",
-      "incident": false,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "오산",
-      "title": "오산시아동보호전문기관, 아동·후원자 함께 연말 케이크 만들기",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yZW81YXd1bXc0c2VwOVZZUnZfVXk0RUhnMW41NXJySlBmQ1FTXzFYQ1Q3TFpnRXBWamQ0SXpYUU1UZmt6Z2VMeEt3Y19KcExBaVl2Z0FBODlLU0x5b3RkaEZ3R3FzcHNxc1dUYzNmUQ?oc=5",
-      "publisher": "톱뉴스",
-      "publishedAt": "2026-12-26T08:10:37+09:00",
       "incident": false,
       "relatedArticles": [],
       "relatedCount": 0,
@@ -1941,107 +1773,60 @@
       "relatedArticles": [],
       "relatedCount": 0,
       "relevance": "지역기사"
-    },
-    {
-      "city": "화성",
-      "title": "화성동탄署, 연말 음주운전 특별단속 실시",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JZmNhQWFfRHFrVFVESkdscEdNXzMwVlJxQk9uRkR3OTZHR0w3LXhuYTRTNUNLMXlBLU50alBYTmozeFFXREp5ZE5wcWUxVGMxTGZnUzM0cVJLa0w0UFMydE15WEJ2SU11dmhERmhYMNIBckFVX3lxTFBkaHEtYXo5N3g3aVdxdWltbkpBQ0ZhVWdqVVVWYTdMU0NydW5aazJSeDVaN2hwdDBRcFRwekZ3T2NxSmJSN0hwY3QzNXhudVJnYXZsS2pCNEprNzBvUmNVV21BQWw2RmpvemFPVnJtc2p4Zw?oc=5",
-      "publisher": "뉴스 따옴",
-      "publishedAt": "2026-12-24T20:05:45+09:00",
-      "incident": true,
-      "relatedArticles": [],
-      "relatedCount": 0,
-      "relevance": "지역기사"
-    },
-    {
-      "city": "수원",
-      "title": "수원시청소년상담복지센터, 경찰서 연계 청소년 선도프로그램 ‘사랑의 교실’ 운영",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uN2pzaDlnMDI3ZnpPOEl2S25ZZ0dvTUFTRHhnT2gxY0taNDFwVmp5Snl3VDBmbHhDcVFTT2FPNFA4OEtXcnZwRkhIdktrcXNxNTdmS2RQa2R0ZkZ6TXhQcmZNc2VqdnVnOEFNUXN3WkQzUQ?oc=5",
-      "publisher": "웹이코노미",
-      "publishedAt": "2026-12-24T19:04:47+09:00",
-      "incident": true,
-      "relatedArticles": [
-        {
-          "city": "수원",
-          "title": "수원시청소년청년재단 경찰서 연계 청소년 선도프로그램 '사랑의 교실'",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQUGFhTEJyQS1kRzdteHJpbFllaEN2ZUF4Rm5Hb0hXajNYb0YzSUpZSlNtZVEyVDJySDM4Qm1GMklueVYwME5Lal9rd0pGS3dBX0ZEQVRDSzg5MlNDeElFOVV4QmVFMDNjUEE?oc=5",
-          "publisher": "한국시사경제",
-          "publishedAt": "2026-12-24T15:12:01+09:00",
-          "incident": false
-        },
-        {
-          "city": "수원",
-          "title": "수원시청소년청년재단 경찰서 연계 청소년 선도프로그램 '사랑의 교실'",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04dlVBOHJRNDZWb2gzLUx0eTBWUWpyT0ZLWGZsVTRYNTVkODl6QkQ2WlQzMUota3IwVkxFajBQMGl0bXByT2tiV2FZYmpYaGxpN2J4WmtvbWViOXpfaU9KbEM4UQ?oc=5",
-          "publisher": "경기탑뉴스",
-          "publishedAt": "2026-12-24T15:10:21+09:00",
-          "incident": false
-        },
-        {
-          "city": "수원",
-          "title": "수원시청소년청년재단 경찰서 연계 청소년 선도프로그램 `사랑의 교실`",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pY0JKQlpBOWtDbWNGMk5HUnJWU2hjb1ZPMVRlY1JQV2Z2bkREeW1hRUNOQ1gxV2VNdTB4ZjJqdVhHUlZWVVYtTWV3?oc=5",
-          "publisher": "경기평화신문",
-          "publishedAt": "2026-12-24T13:10:00+09:00",
-          "incident": false
-        }
-      ],
-      "relatedCount": 3,
-      "relevance": "지역기사"
     }
   ],
   "weather": {
-    "updatedAt": "2026-12-27T08:08:40+09:00",
+    "updatedAt": "2026-12-28T06:07:11+09:00",
     "source": "Open-Meteo",
     "cities": {
       "수원": {
-        "temperature": -14.8,
-        "weatherCode": 0,
-        "precipitationProbability": 0
+        "temperature": -0.1,
+        "weatherCode": 3,
+        "precipitationProbability": 43
       },
       "화성": {
-        "temperature": -12.2,
-        "weatherCode": 0,
-        "precipitationProbability": 0
+        "temperature": 2.9,
+        "weatherCode": 3,
+        "precipitationProbability": 61
       },
       "용인": {
-        "temperature": -14.7,
-        "weatherCode": 0,
-        "precipitationProbability": 0
+        "temperature": -1.7,
+        "weatherCode": 3,
+        "precipitationProbability": 35
       },
       "오산": {
-        "temperature": -13.4,
-        "weatherCode": 0,
-        "precipitationProbability": 0
+        "temperature": -2.4,
+        "weatherCode": 3,
+        "precipitationProbability": 43
       },
       "안산": {
-        "temperature": -12.1,
-        "weatherCode": 0,
-        "precipitationProbability": 0
+        "temperature": 1.4,
+        "weatherCode": 53,
+        "precipitationProbability": 61
       },
       "평택": {
-        "temperature": -13.3,
-        "weatherCode": 0,
-        "precipitationProbability": 0
+        "temperature": -3.1,
+        "weatherCode": 1,
+        "precipitationProbability": 33
       },
       "이천": {
-        "temperature": -13.8,
-        "weatherCode": 0,
-        "precipitationProbability": 0
+        "temperature": -4.0,
+        "weatherCode": 3,
+        "precipitationProbability": 14
       },
       "과천": {
-        "temperature": -14.4,
-        "weatherCode": 0,
-        "precipitationProbability": 0
+        "temperature": -0.9,
+        "weatherCode": 73,
+        "precipitationProbability": 63
       }
     }
   },
   "monitoring": {
     "incidentRetentionHours": 72,
     "generalRetentionHours": 36,
-    "incidentCount": 7,
-    "groupCount": 166,
-    "relatedReports": 18,
+    "incidentCount": 8,
+    "groupCount": 151,
+    "relatedReports": 12,
     "note": "기사 발행시각 기준 보존. 사건 발생시각 및 실제 긴급성은 검증되지 않음"
   }
 }
